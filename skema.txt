@@ -1,0 +1,25 @@
+class Pegawai
+---------------------
++ id
++ nama
++ golongan
++ tgl_lahir
+---------------------
++ totalGaji() => getGajiPokok() + getTunjangan()
++ getUsia() => return usia dalam tahun
+
+
+class Dosen extends Pegawai
+---------------------------
++ NIDN
+---------------------------
++ getTunjangan() => return 1.500.000
++ getTujanganFungsional() => tergantung usia
++ totalGaji() => totalGaji + getTujanganFungsional()
+
+
+class NonDosen extends Pegawai
+------------------------------
+
+------------------------------
++ getTunjangan() => return 1.000.000

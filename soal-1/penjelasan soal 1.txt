@@ -1,0 +1,27 @@
+
+ada 2 class:
+- laki
+  - getTB (tinggi badan)
+  - get BBI (berat badan ideal)
+- perempuan
+  - getTB
+  - get BBI
+
+gunakan konsep inheritance untuk mengerjakan soal di atas
+
+rumus BBI Broca :
+Pria: Berat badan ideal (kilogram) = [tinggi badan (sentimeter) – 100] – [(tinggi badan (sentimeter) – 100) x 10 persen]
+Wanita: Berat badan ideal (kilogram) = [tinggi badan (sentimeter) – 100] – [(tinggi badan (sentimeter) – 100) x 15 persen]
+
+inheritance
+
+ encapsulation 
+ publik privet, siapa dan akses. getset, sub method
+
+abstraction mirip interface
+nama2 method, 
+hanya menampilkan nama2 method. fungsi interface "bentuk simpel class, hanya menampilkan nama2 method"
+
+polismor
+perubahan isi mehod
+
